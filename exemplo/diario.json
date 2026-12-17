@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-10",
+      "mood": 3,
+      "sleep": 6.5,
+      "appetite": 3,
+      "pain": 4
+    },
+    {
+      "date": "2026-12-11",
+      "mood": 4,
+      "sleep": 7,
+      "appetite": 3,
+      "pain": 3
+    },
+    {
+      "date": "2026-12-12",
+      "mood": 4,
+      "sleep": 6,
+      "appetite": 4,
+      "pain": 3
+    },
+    {
+      "date": "2026-12-13",
+      "mood": 5,
+      "sleep": 7.5,
+      "appetite": 4,
+      "pain": 2
+    },
+    {
+      "date": "2026-12-14",
+      "mood": 5,
+      "sleep": 7,
+      "appetite": 4,
+      "pain": 2
+    }
+  ]
+}
